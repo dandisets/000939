@@ -38,8 +38,9 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 710322227564
+  numberOfBytes: 707175472838
   numberOfFiles: 30
+  numberOfSamples: 1
   numberOfSubjects: 30
   schemaKey: AssetsSummary
   species:
@@ -56,6 +57,7 @@ assetsSummary:
   - ProcessingModule
   - Position
   - ElectricalSeries
+  - OptogeneticStimulusSite
 citation: Duszkiewicz, Adrian; Skromne Carrasco, Sofia; Peyrache, Adrien (2026) Large-scale
   recordings of head direction cells in mouse postsubiculum (Version draft) [Data
   set]. DANDI Archive. https://dandiarchive.org/dandiset/000939/draft

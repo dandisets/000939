@@ -38,7 +38,7 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 707804452373
+  numberOfBytes: 712790623293
   numberOfFiles: 30
   numberOfSamples: 1
   numberOfSubjects: 30
@@ -49,7 +49,6 @@ assetsSummary:
     schemaKey: SpeciesType
   variableMeasured:
   - LFP
-  - OptogeneticSeries
   - SpatialSeries
   - ElectrodeGroup
   - CompassDirection
@@ -57,6 +56,7 @@ assetsSummary:
   - ProcessingModule
   - Position
   - ElectricalSeries
+  - OptogeneticSeries
   - OptogeneticStimulusSite
 citation: Duszkiewicz, Adrian; Skromne Carrasco, Sofia; Peyrache, Adrien (2026) Large-scale
   recordings of head direction cells in mouse postsubiculum (Version draft) [Data
